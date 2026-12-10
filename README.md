@@ -17,6 +17,12 @@ Each project has its own public repository so it can be reviewed independently.
 - [IOC Normalizer](https://github.com/ElbekjonMamatkarimov/ioc-normalizer) — local indicator normalization and deduplication.
 - [Security Incident Playbook](https://github.com/ElbekjonMamatkarimov/security-incident-playbook) — human-approved response checklists.
 
+- [Email Header Analyzer](https://github.com/ElbekjonMamatkarimov/email-header-analyzer) — local email authentication-header analysis.
+- [File Integrity Checker](https://github.com/ElbekjonMamatkarimov/file-integrity-checker) — SHA-256 manifest creation and verification.
+- [Alert Deduplicator](https://github.com/ElbekjonMamatkarimov/alert-deduplicator) — transparent security-alert grouping and noise reduction.
+- [Security Baseline Auditor](https://github.com/ElbekjonMamatkarimov/security-baseline-auditor) — explainable checks against a JSON security baseline.
+- [Security Workflow Router](https://github.com/ElbekjonMamatkarimov/security-workflow-router) — human-approved routing for security workflow events.
+
 ## Approach
 
 The projects are deliberately understandable and safe. They do not scan networks, visit submitted URLs, block traffic, install software, change system settings, or replace human investigation. They show how I am turning cybersecurity and AI-automation concepts into tested tools with clear limits and human approval gates.
