@@ -23,6 +23,10 @@ Each project has its own public repository so it can be reviewed independently.
 - [Security Baseline Auditor](https://github.com/ElbekjonMamatkarimov/security-baseline-auditor) — explainable checks against a JSON security baseline.
 - [Security Workflow Router](https://github.com/ElbekjonMamatkarimov/security-workflow-router) — human-approved routing for security workflow events.
 
+- [AI Opportunity Planner](https://github.com/ElbekjonMamatkarimov/ai-opportunity-planner) — explainable AI business and career experiments without profit promises.
+- [AI Data Protection Advisor](https://github.com/ElbekjonMamatkarimov/ai-data-protection-advisor) — hashing, verification, and accurate protection-method guidance.
+- [Local Personal Workflow Agent](https://github.com/ElbekjonMamatkarimov/local-personal-workflow-agent) — mock connector filtering with dry-run and approval gates.
+
 ## Approach
 
 The projects are deliberately understandable and safe. They do not scan networks, visit submitted URLs, block traffic, install software, change system settings, or replace human investigation. They show how I am turning cybersecurity and AI-automation concepts into tested tools with clear limits and human approval gates.
