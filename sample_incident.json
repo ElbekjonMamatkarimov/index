@@ -1,0 +1,1 @@
+{"title":"Repeated SSH login failures","severity":"medium","status":"investigating","owner":"student analyst","summary":"Several failed login attempts were observed in a training log.","indicators":["192.0.2.10","admin"],"timeline":[{"time":"2026-12-10T08:00Z","event":"Repeated failures detected"}]}
